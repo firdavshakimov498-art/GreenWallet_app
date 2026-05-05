@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "464510860264",
+    "project_id": "greenwalletapp-6f4da",
+    "storage_bucket": "greenwalletapp-6f4da.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:464510860264:android:6719527cd032d56b39025d",
+        "android_client_info": {
+          "package_name": "com.example.greenwallet_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjfeE7ZceEGHRjNLMiP0gWbzmdvjzs0Ow"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
